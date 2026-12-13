@@ -1,0 +1,10 @@
+{
+  "title": "ATX Events",
+  "intro": "Pick who gets invited to Austin events.",
+  "tiers": [
+    { "key": "core", "label": "Core", "list": "ATX Events Core", "hint": "every event" },
+    { "key": "wide", "label": "Wide", "list": "ATX Events Wide", "hint": "bigger events only" }
+  ],
+  "homeCity": { "name": "Austin", "areaCodes": ["512", "737"], "words": ["austin", "atx"] },
+  "noteLists": []
+}

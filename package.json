@@ -1,0 +1,15 @@
+{
+  "name": "contacts-organizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sort Mac Contacts into event invite lists from a local review page.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "export": "./scripts/export-contacts.sh && node scripts/build.mjs",
+    "review": "node scripts/serve.mjs",
+    "backup": "./scripts/backup.sh",
+    "apply:check": "osascript -l JavaScript scripts/apply-lists.js \"$PWD/data/decisions.json\" \"$PWD/data/review.json\" --dry-run",
+    "apply": "./scripts/backup.sh && osascript -l JavaScript scripts/apply-lists.js \"$PWD/data/decisions.json\" \"$PWD/data/review.json\""
+  }
+}
